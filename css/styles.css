@@ -1711,3 +1711,23 @@ a{ color: inherit; }
   .card, .case, .figure, .shot{ break-inside: avoid; }
   a{ text-decoration: none; }
 }
+
+/* ---------- AI video card ---------- */
+.card__media--videos{
+  background: #16211E;
+}
+.video-trio{
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2px;
+}
+.video-trio img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  opacity: .94;
+}
+.card:hover .video-trio img{ transform: none; }
